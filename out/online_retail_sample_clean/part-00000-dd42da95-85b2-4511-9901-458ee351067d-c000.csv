@@ -1,0 +1,21 @@
+InvoiceNo,StockCode,Description,Quantity,InvoiceDate,UnitPrice,CustomerID,Country,InvoiceTime
+536365,71053,White metal lantern,6.0,2010-01-12,3.39,17850,United Kingdom,08:26
+536379,22423,Usb charging cable,0.0,2010-01-12,5.99,13047,United Kingdom,12:30
+536375,22960,Card holder,4.0,2010-01-12,1.95,17850,Germany,11:00
+536378,22633,Hand painted bowl,1000.0,2010-01-12,4.25,12583,United Kingdom,12:15
+536370,22633,Hand painted bowl,2.0,2010-12-01,4.25,12583,United Kingdom,09:35
+536376,22745,Set of 3 boxes,2.0,2010-01-12,6.95,12583,United Kingdom,11:30
+536369,21749,Party bunting,6.0,2010-01-12,1.85,17850,France,09:20
+536368,22745,Set of 3 boxes,3.0,2010-12-01,6.95,12583,United Kingdom,09:00:00
+536367,85123A,White hanging heart,-6.0,2010-01-12,2.55,13047,United Kingdom,08:34
+536365,85123A,White hanging heart,6.0,2010-01-12,2.55,17850,United Kingdom,08:26
+536372,22632,Bathroom mirror,3.0,2010-12-01,3.75,12583,United Kingdom,10:05
+536382,22633,Hand painted bowl,1.0,2010-01-12,4.25,12583,United Kingdom,13:30
+536380,22960,Card holder,-1.0,2010-01-12,1.95,17850,France,12:50
+536377,21749,Party bunting,3.0,2010-01-12,1.85,17850,United Kingdom,12:00
+536365,84406B,Antique silver clock,8.0,2010-01-12,2.75,17850,United Kingdom,08:26
+536373,22423,Usb charging cable,5.0,2010-12-01,5.99,13047,United Kingdom,10:15
+536371,84029G,Bathroom blush,1.0,2010-01-12,4.25,13047,United Kingdom,09:56
+536366,84406B,Antique silver clock,2.0,2010-01-12,2.75,17850,United Kingdom,08:28
+536374,84029G,Bathroom blush,2.0,2010-01-12,4.25,17850,United Kingdom,10:25
+536381,21749,Party bunting,2.0,2010-01-12,1.85,17850,United Kingdom,13:10
